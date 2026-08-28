@@ -1,0 +1,9 @@
+# 安装产物与本地开发残留，不进仓库
+node_modules/
+plugins/
+
+# 临时文件
+*.tmp
+
+# 皮肤市场目录缓存（可重新在线拉取），只保留启用状态 state.json
+.dsh-skin-market/catalog.json

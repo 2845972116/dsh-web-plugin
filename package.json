@@ -1,0 +1,34 @@
+{
+  "name": "dsh-profile-web",
+  "private": false,
+  "dsh": {
+    "profile": {
+      "bundles": [
+        "@deepseek-ai/dsh-base",
+        "@deepseek-ai/dsh-web-app",
+        "@linxin666/dsh-liangshen",
+        "dshmarket",
+        "dsh-skin-market",
+        "dsh-client-liang-intensity-skin",
+        "dsh-find-plugin",
+        "dsh-mobile-ui",
+        "dsh-at-file",
+        "dsh-context",
+        "@liustack/modlens",
+        "liang-ancestor-gold"
+      ]
+    }
+  },
+  "dependencies": {
+    "@linxin666/dsh-liangshen": "^0.3.3",
+    "@liustack/modlens": "^3.24.2",
+    "dsh-at-file": "git+https://github.com/omdsh-dev/dsh-at-file.git",
+    "dsh-client-liang-intensity-skin": "github:kingOfSoySauce/dsh-liang-skin#v0.1.4",
+    "dsh-context": "^0.31.0",
+    "dsh-find-plugin": "^0.3.7",
+    "dsh-mobile-ui": "github:TZHR-invest/dsh-plugins#path:/packages/dsh-mobile-ui",
+    "dsh-skin-market": "github:kingOfSoySauce/dsh-skin-market",
+    "dshmarket": "^1.26.0",
+    "liang-ancestor-gold": "github:2845972116/dsh-liang-ancestor-gold"
+  }
+}
